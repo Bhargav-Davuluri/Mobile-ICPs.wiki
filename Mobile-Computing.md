@@ -50,14 +50,14 @@ f. When clicked on the 'ORDER' button, an option to send an email with the summa
 
 ![code 8](https://github.com/Bhargav-Davuluri/Mobile-ICPs/blob/master/Documentation/Screenshot%20(25).png)
 
-![code 8](https://github.com/Bhargav-Davuluri/Mobile-ICPs/blob/master/Documentation/Screenshot%20(25).png)
+![code 9](https://github.com/Bhargav-Davuluri/Mobile-ICPs/blob/master/Documentation/Screenshot%20(26).png)
 
-![code 8](https://github.com/Bhargav-Davuluri/Mobile-ICPs/blob/master/Documentation/Screenshot%20(25).png)
+![code 10](https://github.com/Bhargav-Davuluri/Mobile-ICPs/blob/master/Documentation/Screenshot%20(27).png)
 
-![code 8](https://github.com/Bhargav-Davuluri/Mobile-ICPs/blob/master/Documentation/Screenshot%20(25).png)
+![code 11](https://github.com/Bhargav-Davuluri/Mobile-ICPs/blob/master/Documentation/Screenshot%20(28).png)
 
-![code 8](https://github.com/Bhargav-Davuluri/Mobile-ICPs/blob/master/Documentation/Screenshot%20(25).png)
+![code12](https://github.com/Bhargav-Davuluri/Mobile-ICPs/blob/master/Documentation/Screenshot%20(29).png)
 
-![code 8](https://github.com/Bhargav-Davuluri/Mobile-ICPs/blob/master/Documentation/Screenshot%20(25).png)
+![code 13](https://github.com/Bhargav-Davuluri/Mobile-ICPs/blob/master/Documentation/Screenshot%20(30).png)
 
 
