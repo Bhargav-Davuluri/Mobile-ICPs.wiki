@@ -12,15 +12,15 @@ GitHub
 
 # Implementation:
 
-### SQLite:
+## Firebase:
 
-1.Open the use case SQLite provided in the source code and understand how the control flows from source code to UI
+1.Open the use case 'Firebase' provided in source code and understand how the control flows from source code to UI
 
-2.Add the following functionality to the app
+2.Add the following functionalities to the app:
 
-deleting employee or employer details
+• Log out
 
-Updating employee details
+• Delete feature
 
 ## Code
 
@@ -48,15 +48,17 @@ Updating employee details
 
 ![delete](https://github.com/Bhargav-Davuluri/Mobile-ICPs/blob/master/ICP12/Documentation/firebase-output-database.JPG)
 
-## Firebase:
 
-1.Open the use case 'Firebase' provided in source code and understand how the control flows from source code to UI
+### SQLite:
 
-2.Add the following functionalities to the app:
+1.Open the use case SQLite provided in the source code and understand how the control flows from source code to UI
 
-• Log out
+2.Add the following functionality to the app
 
-• Delete feature
+deleting employee or employer details
+
+Updating employee details
+
 
 ## Code
 
